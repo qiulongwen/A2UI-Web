@@ -1,0 +1,156 @@
+:root {
+  --a2ui-color-primary: #0f766e;
+  --a2ui-color-on-primary: #ffffff;
+  --a2ui-color-background: #f4f7f6;
+  --a2ui-color-surface: #ffffff;
+  --a2ui-color-on-background: #0f172a;
+  --a2ui-color-border: #d6dee2;
+  --a2ui-font-family-title: 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: var(--a2ui-color-on-background);
+  background: var(--a2ui-color-background);
+  font-family: var(--a2ui-font-family-title);
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.page-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.page-header p,
+.bound-name,
+.action-panel h2 {
+  margin-top: 0;
+}
+
+.page-error {
+  padding: 0.75rem 1rem;
+  border: 1px solid #b91c1c;
+  border-radius: 0.5rem;
+  color: #7f1d1d;
+  background: #fef2f2;
+}
+
+.a2ui-card {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--a2ui-color-border);
+  border-radius: 0.75rem;
+  background: var(--a2ui-color-surface);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+}
+
+.a2ui-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.a2ui-text {
+  display: block;
+  margin: 0;
+}
+
+.a2ui-text-caption {
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.a2ui-field,
+.a2ui-choice {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.a2ui-field-label,
+.a2ui-choice legend {
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.a2ui-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--a2ui-color-border);
+  border-radius: 0.5rem;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+}
+
+.a2ui-choice-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.a2ui-button {
+  align-self: flex-start;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--a2ui-color-border);
+  border-radius: 0.5rem;
+  font: inherit;
+  cursor: pointer;
+  background: var(--a2ui-color-surface);
+}
+
+.a2ui-button-primary {
+  border-color: transparent;
+  color: var(--a2ui-color-on-primary);
+  background: var(--a2ui-color-primary);
+}
+
+.a2ui-button-primary .a2ui-text {
+  color: var(--a2ui-color-on-primary);
+}
+
+.a2ui-button-borderless {
+  border-color: transparent;
+  background: transparent;
+  color: var(--a2ui-color-primary);
+}
+
+.a2ui-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.bound-name {
+  margin: 1rem 0;
+  font-weight: 600;
+}
+
+.action-panel {
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  background: #e8eeec;
+}
+
+.action-panel pre {
+  margin: 0;
+  overflow: auto;
+  white-space: pre-wrap;
+  font-size: 0.85rem;
+}
+
+.a2ui-pending {
+  color: #64748b;
+}

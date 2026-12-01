@@ -1,0 +1,12 @@
+{
+  "name": "a2ui-web",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @a2ui-web/vue-demo",
+    "typecheck": "npm run typecheck -w @a2ui-web/vue-demo",
+    "build": "npm run build -w @a2ui-web/vue-demo"
+  }
+}
